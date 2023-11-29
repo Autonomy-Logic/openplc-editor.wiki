@@ -1,0 +1,1 @@
+Made based on Microsoft [wiki for vscode](https://github.com/microsoft/vscode/wiki).
