@@ -1,6 +1,7 @@
 ## What is the purpose of this page?
 
 This section contains guidelines for coding style and good programming practices used by this project.
+Please go to the [source code organization](https://github.com/Autonomy-Logic/openplc-editor/wiki/Source-Code-Organization) page, to get a more accurate picture of the project 
 
 ### Names
 
