@@ -5,7 +5,7 @@
 
 **Contributing**
 
-- [How to contribute](https://github.com/Autonomy-Logic/openplc-editor/wiki/How-to-contribute)
+- [How to Contribute](https://github.com/Autonomy-Logic/openplc-editor/wiki/How-to-contribute)
 - [Source Code Organization](https://github.com/Autonomy-Logic/openplc-editor/wiki/Source-Code-Organization)
 - [Coding Guidelines](https://github.com/Autonomy-Logic/openplc-editor/wiki/Coding-Guidelines)
 
