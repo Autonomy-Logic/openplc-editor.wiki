@@ -1,0 +1,1 @@
+Here goes rules about commits
