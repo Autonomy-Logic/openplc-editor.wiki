@@ -1,3 +1,3 @@
-### What is the purpose of this page?
+## Intro
 
 Here we will put instructions on the use of the application.
