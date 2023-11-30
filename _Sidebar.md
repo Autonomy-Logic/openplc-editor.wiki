@@ -11,5 +11,5 @@
 
 **Documentation**
 
-- Page 1
+- [API](https://github.com/Autonomy-Logic/openplc-editor/wiki/API)
 - Page 2
