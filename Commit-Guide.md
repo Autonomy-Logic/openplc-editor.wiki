@@ -10,12 +10,17 @@ The key words “MUST”, “MUST NOT”, “REQUIRED”, “SHALL”, “SHALL 
 The commit message should be structured as follows:
 
 ``` 
-<type>[optional scope]: <description>
+[optional emoji]<type>[optional scope]: <description>
 
 [optional body]
 
 [optional footer(s)]
 ```
+
+### Emoji (Optional)
+
+An emoji can be used to give more context to the commit message.  
+Some examples can be found [here](https://gitmoji.dev/).
 
 ### Types
 
