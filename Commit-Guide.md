@@ -1,3 +1,3 @@
 ## Intro
 
-Here goes rules about commits
+Here goes rules about commits.
