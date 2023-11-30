@@ -1,13 +1,13 @@
-Project Management
+**Project Management**
 
-- Page 1
+- [Development Process](https://github.com/Autonomy-Logic/openplc-editor/wiki/Development-Process)
   - Subpage1
   - Subpage2
 - Page 2
   - Subpage3
   - Subpage4
 
-Contributing
+**Contributing**
 
 - [How to contribute](https://github.com/Autonomy-Logic/openplc-editor/wiki/How-to-contribute)
   - Subpage1
@@ -17,7 +17,7 @@ Contributing
   - Subpage4
 - [Coding Guidelines](https://github.com/Autonomy-Logic/openplc-editor/wiki/Coding-Guidelines)
 
-Documentation
+**Documentation**
 
 - Page 1
   - Subpage1
