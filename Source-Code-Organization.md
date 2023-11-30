@@ -1,6 +1,6 @@
 ## Intro
 
-Here's how the source code on the repository is organized. Directory structure, folder and file descriptions, and so on.
+This is the arrangement of the source code within the repository. Directory organization, descriptions of the files and folders, and so forth.
 
 ### Directory structure
 
