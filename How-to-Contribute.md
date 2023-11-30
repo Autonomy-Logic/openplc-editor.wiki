@@ -6,7 +6,8 @@ We will fill this section with methods that everyone may help with this project,
 
 Technologies required.
 
-- [Node](https://nodejs.org/en/download) >18.*
+- [Node](https://nodejs.org/en/download)
+  - 18.* as minor.
 - A package manager such as npm, yarn or pnpm.
 - Corepack which is a built-in tool that comes with the latests version of Node, can be used to set or download a package manager for your preference.
 
