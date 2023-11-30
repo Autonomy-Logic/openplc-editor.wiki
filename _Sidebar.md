@@ -1,7 +1,6 @@
 **Project Management**
 
 - [Development Process](https://github.com/Autonomy-Logic/openplc-editor/wiki/Development-Process)
-- Page 2
 
 **Contributing**
 
@@ -12,4 +11,3 @@
 **Documentation**
 
 - [API](https://github.com/Autonomy-Logic/openplc-editor/wiki/API)
-- Page 2
