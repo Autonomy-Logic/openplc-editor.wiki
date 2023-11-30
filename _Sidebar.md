@@ -2,8 +2,6 @@
 
 - [Development Process](https://github.com/Autonomy-Logic/openplc-editor/wiki/Development-Process)
 - Page 2
-  - Subpage3
-  - Subpage4
 
 **Contributing**
 
@@ -14,8 +12,4 @@
 **Documentation**
 
 - Page 1
-  - Subpage1
-  - Subpage2
 - Page 2
-  - Subpage3
-  - Subpage4
