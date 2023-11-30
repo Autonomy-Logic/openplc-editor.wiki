@@ -9,12 +9,13 @@ Project Management
 
 Contributing
 
-- Page 1
+- [How to contribute](https://github.com/Autonomy-Logic/openplc-editor/wiki/How-to-contribute)
   - Subpage1
   - Subpage2
-- Page 2
+- [Source Code Organization](https://github.com/Autonomy-Logic/openplc-editor/wiki/Source-Code-Organization)
   - Subpage3
   - Subpage4
+- [Coding Guidelines](https://github.com/Autonomy-Logic/openplc-editor/wiki/Coding-Guidelines)
 
 Documentation
 
