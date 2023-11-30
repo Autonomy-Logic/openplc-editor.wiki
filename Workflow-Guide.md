@@ -1,4 +1,4 @@
-## What is the purpose of this page?
+## Intro
 
 This page contains instructions for working on a certain assignment.
 
