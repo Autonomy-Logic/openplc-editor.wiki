@@ -11,7 +11,7 @@
   - [Workflow](https://github.com/Autonomy-Logic/openplc-editor/wiki/Workflow-Guide)
   - [Branch](https://github.com/Autonomy-Logic/openplc-editor/wiki/Branch-Guide)
   - [Commit](https://github.com/Autonomy-Logic/openplc-editor/wiki/Commit-Guide)
-  - [Test](https://github.com/Autonomy-Logic/openplc-editor/wiki/Test)
+  - [Test](https://github.com/Autonomy-Logic/openplc-editor/wiki/Tests-Guide)
 
 **Documentation**
 
