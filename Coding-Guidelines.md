@@ -16,8 +16,6 @@ Please go to the [source code organization](https://github.com/Autonomy-Logic/op
 
 ### Types
 
-- Type declarations must be prefixed with an uppercase `T`.
-- Interface declarations must be prefixed with an uppercase `I`.
 - Do not introduce new `types` or `values` to the global namespace
 
 ### Comments
