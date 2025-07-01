@@ -7,11 +7,8 @@ We will fill this section with methods that everyone may help with this project,
 Technologies required.
 
 - [Node](https://nodejs.org/en/download)
-  - 18.* as minor.
-- A package manager such as npm, yarn or pnpm.
-- Corepack which is a built-in tool that comes with the latests version of Node, can be used to set or download a package manager for your preference.
-
-- *Yarn is recommended as a choice that tries to preserve compatibility (such as **npm**) and performance (such as **pnpm**).*
+  - 20.* as minor.
+- ``npm`` as package manager.
 
 ### Configuration and usage
 
@@ -25,18 +22,10 @@ Technologies required.
 
    ```sh
    npm install
-   # or
-   yarn
-   # or
-   pnpm install
    ```
 
-3. Run the development server
+3. Run the development build
 
    ```sh
    npm run start:dev
-   # or
-   yarn start:dev
-   # or
-   pnpm start:dev
    ```
